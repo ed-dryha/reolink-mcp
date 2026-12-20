@@ -1,6 +1,6 @@
 [project]
 name = "reolink-mcp"
-version = "1.0.0"
+version = "1.0.1"
 description = "MCP server for Reolink cameras: snapshots, device state, AI detection, PTZ, and deterrence controls over the local network."
 readme = "README.md"
 license = "MIT"

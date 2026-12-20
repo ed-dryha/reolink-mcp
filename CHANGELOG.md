@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-20
+
+### Security
+
+- Config validation errors no longer include the rejected value. In 1.0.0, a
+  password placed in `config.yaml` under a key such as `Password` or `passwd`
+  could be printed in plain text in the startup error, and so end up in MCP
+  client logs. If you saw such an error, upgrade, remove the password from the
+  YAML file, change it on the camera, and delete the affected logs.
+
+### Changed
+
+- README: architecture diagram and an example session.
+
 ## [1.0.0] - 2026-07-11
 
 ### Added
@@ -31,5 +45,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   3.11/3.12/3.13 x ubuntu/macos/windows matrix, plus a per-OS packaging
   smoke check).
 
-[Unreleased]: https://github.com/ed-dryha/reolink-mcp/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/ed-dryha/reolink-mcp/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/ed-dryha/reolink-mcp/releases/tag/v1.0.1
 [1.0.0]: https://github.com/ed-dryha/reolink-mcp/releases/tag/v1.0.0
