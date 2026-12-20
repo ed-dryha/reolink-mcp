@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="960" height="400" rx="16" fill="#ffffff"/>
+  <text x="480" y="44" text-anchor="middle" font-size="22" font-weight="bold" fill="#1f2937">reolink-mcp: Claude talks to your cameras directly</text>
+  <text x="480" y="72" text-anchor="middle" font-size="15" fill="#4b5563">No cloud, no NVR, no home-automation hub in between</text>
+
+  <rect x="40" y="120" width="230" height="170" rx="12" fill="#eef2ff" stroke="#6366f1" stroke-width="2"/>
+  <text x="155" y="160" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">MCP client</text>
+  <text x="155" y="190" text-anchor="middle" font-size="14" fill="#374151">Claude Desktop</text>
+  <text x="155" y="212" text-anchor="middle" font-size="14" fill="#374151">Claude Code</text>
+  <text x="155" y="234" text-anchor="middle" font-size="14" fill="#374151">any MCP client</text>
+  <text x="155" y="268" text-anchor="middle" font-size="13" font-style="italic" fill="#4b5563">"Show me the front door"</text>
+
+  <rect x="365" y="105" width="250" height="200" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="490" y="145" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">reolink-mcp</text>
+  <text x="490" y="175" text-anchor="middle" font-size="14" fill="#374151">6 observe tools</text>
+  <text x="490" y="197" text-anchor="middle" font-size="14" fill="#374151">10 control tools</text>
+  <text x="490" y="227" text-anchor="middle" font-size="13" fill="#4b5563">capability checks on every control</text>
+  <text x="490" y="249" text-anchor="middle" font-size="13" fill="#4b5563">siren time cap, read-only mode</text>
+  <text x="490" y="271" text-anchor="middle" font-size="13" fill="#4b5563">passwords only in env vars</text>
+
+  <rect x="710" y="120" width="210" height="170" rx="12" fill="#fff7ed" stroke="#f59e0b" stroke-width="2"/>
+  <text x="815" y="160" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">Reolink cameras</text>
+  <text x="815" y="190" text-anchor="middle" font-size="14" fill="#374151">snapshots, AI detection</text>
+  <text x="815" y="212" text-anchor="middle" font-size="14" fill="#374151">PTZ presets, zoom</text>
+  <text x="815" y="234" text-anchor="middle" font-size="14" fill="#374151">spotlight, siren, IR</text>
+  <text x="815" y="268" text-anchor="middle" font-size="13" fill="#4b5563">on your local network</text>
+
+  <line x1="270" y1="205" x2="355" y2="205" stroke="#374151" stroke-width="2.5"/>
+  <polygon points="355,198 367,205 355,212" fill="#374151"/>
+  <text x="318" y="193" text-anchor="middle" font-size="12" fill="#4b5563">stdio</text>
+  <line x1="615" y1="205" x2="700" y2="205" stroke="#374151" stroke-width="2.5"/>
+  <polygon points="700,198 712,205 700,212" fill="#374151"/>
+  <text x="662" y="193" text-anchor="middle" font-size="12" fill="#4b5563">LAN</text>
+
+  <text x="480" y="352" text-anchor="middle" font-size="14" fill="#4b5563">pip / uvx install: reolink-mcp  ·  MCP Registry: io.github.ed-dryha/reolink-mcp  ·  MIT</text>
+</svg>

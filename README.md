@@ -1,21 +1,42 @@
 # reolink-mcp
 
+[![PyPI](https://img.shields.io/pypi/v/reolink-mcp)](https://pypi.org/project/reolink-mcp/)
+[![Python](https://img.shields.io/pypi/pyversions/reolink-mcp)](https://pypi.org/project/reolink-mcp/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](https://github.com/ed-dryha/reolink-mcp/blob/main/LICENSE)
+
 An open-source MCP (Model Context Protocol) server for Reolink cameras: lets
 Claude — or any MCP client — see and control Reolink cameras on the local
 network. Snapshots, device state, AI detection states, PTZ presets, and
 deterrence controls (spotlight, siren, IR/white LED). Local network only, no
 cloud.
 
-**Market gap (verified 2026-07-08):** no dedicated Reolink MCP server exists
-on GitHub, npm, or PyPI. Closest prior art requires a middleman:
-`dedsxc/mcp-frigate` (needs Frigate NVR), `homeassistant-mcp` (needs Home
-Assistant). This is a first-mover standalone niche.
-
 A user with a Reolink camera adds `reolink-mcp` to their MCP client config,
 asks "show me the front door camera," and gets a live snapshot — direct to
 camera, no NVR or home-automation daemon in between.
 
+![reolink-mcp connects an MCP client such as Claude straight to Reolink cameras on the local network](https://raw.githubusercontent.com/ed-dryha/reolink-mcp/main/docs/architecture.svg)
+
 <!-- mcp-name: io.github.ed-dryha/reolink-mcp -->
+
+## What a session looks like
+
+An illustrative exchange in Claude Desktop with two configured cameras:
+
+```text
+You:    Is anyone at the front door?
+Claude: (calls get_recent_events for front_door)
+        No person or vehicle is detected at the front door right now.
+You:    Show me the side yard.
+Claude: (calls get_snapshot for side_yard)
+        Here is the current view of the side yard. [image]
+You:    Turn on the side yard spotlight.
+Claude: (calls set_spotlight for side_yard, on)
+        The side yard spotlight is on.
+```
+
+Observe tools only read; control tools change the camera, so your MCP client
+can ask you to approve them, or you can run the server in
+[read-only mode](#safety).
 
 ## Quickstart
 
